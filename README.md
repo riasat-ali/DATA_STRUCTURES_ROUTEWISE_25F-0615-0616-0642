@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- 🔥 HERO NEON WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,25:0f172a,55:1d4ed8,80:0284c7,100:06b6d4&height=260&section=header&text=🚚%20ROUTEWISE&fontSize=78&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=⚡%20NEXT-GEN%20ZERO-STL%20LOGISTICS%20%26%20ROUTE%20OPTIMIZATION%20ENGINE%20⚡&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,25:0f172a,55:1d4ed8,80:0284c7,100:06b6d4&height=250&section=header&text=🚚%20ROUTEWISE&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=⚡%20ZERO-STL%20SMART%20DELIVERY%2C%20PRIORITY%20DISPATCH%20%26%20ROUTE%20OPTIMIZATION%20ENGINE%20⚡&descAlignY=61&descSize=16" width="100%" />
 
 <!-- ⌨️ DYNAMIC TYPING SVG SUBTITLE -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=880&height=75&lines=🚫+0%25+STL+Containers.+100%25+Hand-Crafted+Raw+C%2B%2B+Pointers+%26+Templates.;🧭+Dijkstra+Routing+%7C+🌲+Prim's+MST+%7C+⚖️+AVL+Trees+%7C+🎮+SFML+3.0+Live+Map!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=880&height=75&lines=🚫+0%25+STL+Containers.+100%25+Hand-Crafted+Raw+C%2B%2B+Pointers+%26+Templates.;🧭+Dijkstra+Routing+%7C+🌲+Prim's+MST+%7C+⚖️+AVL+Trees+%7C+🎮+SFML+3.0+Live+Map!" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,8 +22,8 @@
 <!-- ⚡ QUICK TELEPORT BAR -->
 <p align="center">
   <a href="#-why-routewise-exists">🔥 The Hook</a> •
-  <a href="#-end-to-end-system-architecture">🗺️ Architecture</a> •
-  <a href="#-parcel-lifecycle--state-engine">🔄 Lifecycle</a> •
+  <a href="#-three-tier-system-architecture">🗺️ Architecture</a> •
+  <a href="#-parcel-lifecycle--rollback-state-machine">🔄 Lifecycle</a> •
   <a href="#-custom-data-structures-arsenal">⚙️ Custom ADTs</a> •
   <a href="#-live-visual-showcase">📸 Visual Showcase</a> •
   <a href="#-speed--benchmark-arena">⚡ Benchmarks</a> •
@@ -37,9 +37,9 @@
 
 ## 🔥 Why RouteWise Exists
 
-Picture a bustling metropolitan courier hub processing **hundreds of parcels every hour**—from everyday e-commerce boxes to **life-critical hospital deliveries** that cannot afford a single minute of delay.
+Picture a bustling metropolitan courier hub processing **hundreds of parcels every hour**—from everyday e-commerce packages to **life-critical hospital deliveries** that cannot afford a single minute of delay.
 
-In legacy systems built on flat lists and manual dispatching:
+In legacy systems built on unindexed lists and manual dispatching:
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -67,32 +67,28 @@ In legacy systems built on flat lists and manual dispatching:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🗺️ End-to-End System Architecture
+## 🗺️ Three-Tier System Architecture
 
 ```mermaid
 flowchart TB
-    subgraph TIER1["🔐 TIER 1: AUTHENTICATION & DATA INGESTION"]
+    subgraph TIER1["🔐 TIER 1: PRESENTATION, AUTH & INTEGRATION LAYER (main.cpp)"]
         direction LR
-        AUTH["🛡️ Role-Based Login\n(Users.txt: Admin / Dispatcher)"]
-        FILES[("📂 Flat-File Store\ncustomers.txt | parcels.txt | network.txt")]
-        AUTH & FILES --> M1["🏢 MODULE 1: Record Engine\n(MODULE1.h + MODELS.h)"]
+        AUTH["🛡️ Role-Based Login\n(Users.txt: Admin / Dispatcher / Guest)"]
+        CLI["⌨️ 20-Option Interactive Command Center\n+ Flat-File Persistence (.txt / .csv)"]
+        AUTH <--> CLI
     end
 
-    subgraph TIER2["⚙️ TIER 2: ZERO-STL CORE DATA STRUCTURES ENGINE"]
+    subgraph TIER2["⚙️ TIER 2: EIGHT ZERO-STL LOGISTICS & GRAPH MODULES"]
         direction LR
-        M1 --> HT["⚡ Linear-Probe Hash Table\nPrime Buckets + Auto-Rehash\nO(1) Tracking Lookup"]
-        M1 --> TREES["🌲 MODULE 4: Dual Tree Index\nUnbalanced BST vs. Self-Balancing AVL\n(LL / RR / LR / RL Rotations)"]
-        M1 --> DISP["🚦 MODULE 2: Dual Dispatch Router\n🔥 Max-Heap (Urgent) + 🚶 FIFO Queue (Normal)"]
-        DISP --> HIST["⏪ MODULE 3: Audit & Rollback\n🔗 Linked List History + 🥞 LIFO Undo Stack"]
+        M12["🏢 M1 & M2 (Uzair)\nHash Table + Customer List\nMax-Heap + FIFO Queue"]
+        M348["🌲 M3, M4 & M8 (Rana Riasat)\nHistory List + Undo Stack\nBST vs. AVL + Prim's MST"]
+        M567["🌐 M5, M6 & M7 (Hasnain)\nDual City Graph (List & Matrix)\nIterative BFS/DFS + Dijkstra"]
     end
 
-    subgraph TIER3["🌐 TIER 3: CITY GRAPH INTELLIGENCE & SFML 3.0 VISUALIZER"]
+    subgraph TIER3["🧱 TIER 3: CUSTOM FOUNDATION ADTs & SFML 3.0 VISUALIZER"]
         direction LR
-        GRAPH["🗺️ MODULE 5: Weighted City Graph\n(Adjacency List + Dynamic Adjacency Matrix)"]
-        GRAPH --> TRAV["🔍 MODULE 6\nIterative BFS & DFS\nReachability Check"]
-        GRAPH --> DIJK["🧭 MODULE 7\nDijkstra Shortest Path\n+ Stack Backtracker"]
-        GRAPH --> PRIM["🌲 MODULE 8\nPrim's Minimum Spanning Tree\n(64.2% Road Cost Saved)"]
-        DIJK & PRIM & HIST --> GUI["🎮 SFML 3.0 Map & Analytics\n1000x700 Interactive Window + CSV/TXT Reports"]
+        ADTS["⚡ LINKEDLIST.h • STACK.h • QUEUE.h • HEAP.h • MODELS.h\n(Raw Pointers, Dynamic Arrays & Deterministic RAII Destructors)"]
+        GUI["🎮 SFML 3.0 City Map (1000×700)\nFull Network | Dijkstra Path | Prim's MST"]
     end
 
     TIER1 ==> TIER2 ==> TIER3
@@ -104,7 +100,7 @@ flowchart TB
 
 ---
 
-## 🔄 Parcel Lifecycle & State Engine
+## 🔄 Parcel Lifecycle & Rollback State Machine
 
 Every parcel moves through a deterministic state machine backed by real-time stack snapshots—allowing instant rollback at any stage:
 
@@ -142,19 +138,19 @@ stateDiagram-v2
     </tr>
     <tr>
       <td><b>🔥 Binary Max-Heap</b></td>
-      <td><code>HEAP.h</code></td>
+      <td><code>HEAP.h / MODULE2.h</code></td>
       <td>Priority scheduling for urgent shipments (<code>P5 → P1</code>)</td>
       <td>Dynamic resizing array heap with secondary arrival-order tie-breaking (<code>order_a &lt; order_b</code>)</td>
     </tr>
     <tr>
       <td><b>🚶 FIFO Queue</b></td>
-      <td><code>QUEUE.h</code></td>
+      <td><code>QUEUE.h / MODULE6.h</code></td>
       <td>Standard delivery queue & level-order BFS exploration</td>
       <td>$\mathcal{O}(1)$ head/tail pointer operations built atop templated <code>LinkedList&lt;T&gt;</code></td>
     </tr>
     <tr>
       <td><b>🥞 LIFO Stack</b></td>
-      <td><code>STACK.h</code></td>
+      <td><code>STACK.h / MODULE3.h</code></td>
       <td><code>Ctrl+Z</code> Undo engine, iterative DFS & route backtracking</td>
       <td>Stores <code>UndoRecord</code> state deltas to revert dispatches back into Heap/Queue</td>
     </tr>
@@ -166,9 +162,9 @@ stateDiagram-v2
     </tr>
     <tr>
       <td><b>🌐 Weighted Graph</b></td>
-      <td><code>MODULE5.h</code></td>
+      <td><code>MODULE5.h–8.h</code></td>
       <td>Models 8 city hubs & 14 weighted roads for routing & MST</td>
-      <td>Hybrid <b>Adjacency List</b> (fast traversal) + <b>Adjacency Matrix</b> ($\mathcal{O}(1)$ edge lookup)</td>
+      <td>Hybrid <b>Adjacency List</b> (BFS/DFS/Dijkstra) + <b>Adjacency Matrix</b> (Prim's MST & SFML)</td>
     </tr>
   </tbody>
 </table>
@@ -183,16 +179,16 @@ stateDiagram-v2
 ║                     Role-Based Access: Admin & Dispatcher                    ║
 ╠══════════════════════════════════════╦═══════════════════════════════════════╣
 ║  📦 CUSTOMER & PARCEL REGISTRY       ║  🌐 CITY GRAPH & ROUTE OPTIMIZATION   ║
-║  [1]  Register Customer (Admin)      ║  [11] City Network (Add/Display/Load) ║
-║  [2]  Register Parcel (Admin)        ║  [12] BFS Reachability Traversal      ║
-║  [3]  O(1) Hash Tracking Lookup      ║  [13] DFS Deep Corridor Exploration   ║
-║  [4]  Add Normal Delivery Request    ║  [14] Dijkstra Shortest Route         ║
-║  [5]  Add Urgent Delivery Request    ║  [15] Prim's Minimum Spanning Tree    ║
+║  [1]  Register Customer (M1)         ║  [11] City Network (Load/Add - M5)    ║
+║  [2]  Register Parcel (M1)           ║  [12] BFS Reachability Traversal (M6) ║
+║  [3]  O(1) Hash Tracking Lookup      ║  [13] DFS Deep Exploration (M6)       ║
+║  [4]  Add Normal Delivery (M2)       ║  [14] Dijkstra Shortest Route (M7)    ║
+║  [5]  Add Urgent Delivery (M2)       ║  [15] Prim's Minimum Spanning Tree(M8)║
 ╠══════════════════════════════════════╬═══════════════════════════════════════╣
 ║  ⚡ DISPATCH & UNDO OPERATIONS       ║  📊 DIAGNOSTICS & SFML 3.0 VISUALS    ║
-║  [6]  Process Next Priority Parcel   ║  [16] BST vs. AVL Live Benchmark      ║
-║  [7]  Mark Parcel as Delivered       ║  [17] Live System Telemetry           ║
-║  [8]  Undo Last Action (LIFO Stack)  ║  [18] Safe Shutdown & Memory Cleanup  ║
+║  [6]  Process Next Priority Parcel   ║  [16] BST vs. AVL Benchmark (M4)      ║
+║  [7]  Mark Parcel as Delivered (M3)  ║  [17] Live System Telemetry           ║
+║  [8]  Undo Last Action (Stack - M3)  ║  [18] Safe Shutdown & Memory Cleanup  ║
 ║  [9]  Display Pending Heap & Queue   ║  [19] Export Reports (.txt / .csv)    ║
 ║  [10] View Parcels, Customers & Logs ║  [20] Launch SFML 3.0 City Map! 🎮    ║
 ╚══════════════════════════════════════╩═══════════════════════════════════════╝
@@ -222,43 +218,43 @@ Launch a dedicated `1000×700` hardware-accelerated window and toggle live graph
 <table>
   <tr>
     <td align="center" width="50%">
-      <b>📦 Parcel Registration (Option 2)</b><br/>
+      <b>📦 Parcel Registration (Option 2 — M1)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Parcel_Registration.png" width="100%" />
       <sub>Validates hubs & inserts simultaneously into Hash Table, BST & AVL.</sub>
     </td>
     <td align="center" width="50%">
-      <b>⚡ O(1) Hash Tracking Lookup (Option 3)</b><br/>
+      <b>⚡ O(1) Hash Tracking Lookup (Option 3 — M1/M4)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Tracking_Lookup.png" width="100%" />
       <sub>Locates Tracking ID <code>1005</code> in 1 hash probe & 1 AVL step.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>🔥 Max-Heap vs. FIFO Queue (Option 9)</b><br/>
+      <b>🔥 Max-Heap vs. FIFO Queue (Option 9 — M2)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Urgent_Delivery.png" width="100%" />
       <sub>Urgent P5 parcels preempt normal deliveries with arrival tie-breaking.</sub>
     </td>
     <td align="center" width="50%">
-      <b>🚚 Priority Dispatch Execution (Option 6)</b><br/>
+      <b>🚚 Priority Dispatch Execution (Option 6 — M2/M3)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Dispatched_Orders.png" width="100%" />
       <sub>Extracts highest-priority shipment & pushes rollback delta to Undo Stack.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>🧭 Dijkstra Shortest Path (Option 14)</b><br/>
+      <b>🧭 Dijkstra Shortest Path (Option 14 — M7)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Route_Optimizaton.png" width="100%" />
       <sub>Optimal route: <code>Warehouse → City Center → University → Airport (18 km)</code>.</sub>
     </td>
     <td align="center" width="50%">
-      <b>🌲 Prim's Minimum Spanning Tree (Option 15)</b><br/>
+      <b>🌲 Prim's Minimum Spanning Tree (Option 15 — M8)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/MST.png" width="100%" />
       <sub>Connects all 8 hubs in <b>34 km</b> vs. 95 km—saving <b>61 km (64.2%)</b>!</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>⚖️ BST vs. AVL Height Benchmark (Option 16)</b><br/>
+      <b>⚖️ BST vs. AVL Height Benchmark (Option 16 — M4)</b><br/>
       <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/BST%20VS%20AVL.png" width="100%" />
       <sub>Sorted IDs skew BST to height <b>10</b>, while AVL stays balanced at height <b>4</b>!</sub>
     </td>
@@ -288,17 +284,17 @@ Prim's Minimum Spanning Tree     : ███████               34 km ( 3
 ### 📐 Asymptotic Complexity Matrix
 *(Where $N$ = Parcels, $V$ = City Locations, $E$ = Connecting Roads)*
 
-| Operation | Underlying Data Structure | Average | Worst Case | Space |
-| :--- | :--- | :---: | :---: | :---: |
-| **Tracking ID Lookup** | Linear-Probing Hash Table | $\mathcal{O}(1)$ | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ |
-| **Normal Dispatch** | Custom Linked FIFO Queue | $\mathcal{O}(1)$ | $\mathcal{O}(1)$ | $\mathcal{O}(1)$ |
-| **Urgent Dispatch** | Dynamic Binary Max-Heap | $\mathcal{O}(\log N)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ |
-| **Undo Last Action** | Custom LIFO Undo Stack | $\mathcal{O}(1)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(H)$ |
-| **Ordered Search (BST)** | Unbalanced Binary Search Tree | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ |
-| **Ordered Search (AVL)** | Height-Balanced AVL Tree | $\mathcal{O}(\log N)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ |
-| **Network Reachability** | Iterative BFS / DFS | $\mathcal{O}(V + E)$ | $\mathcal{O}(V + E)$ | $\mathcal{O}(V)$ |
-| **Shortest Delivery Route** | Dijkstra's Algorithm | $\mathcal{O}(V^2 + E)$ | $\mathcal{O}(V^2 + E)$ | $\mathcal{O}(V)$ |
-| **Minimum Network Plan** | Prim's MST Algorithm | $\mathcal{O}(V^2)$ | $\mathcal{O}(V^2)$ | $\mathcal{O}(V)$ |
+| Module | Operation | Underlying Data Structure | Average | Worst Case | Space |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| **M1** | **Tracking ID Lookup** | Linear-Probing Hash Table | $\mathcal{O}(1)$ | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ |
+| **M2** | **Normal Dispatch** | Custom Linked FIFO Queue | $\mathcal{O}(1)$ | $\mathcal{O}(1)$ | $\mathcal{O}(1)$ |
+| **M2** | **Urgent Dispatch** | Dynamic Binary Max-Heap | $\mathcal{O}(\log N)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ |
+| **M3** | **Undo Last Action** | Custom LIFO Undo Stack | $\mathcal{O}(1)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(H)$ |
+| **M4** | **Ordered Search (BST)** | Unbalanced Binary Search Tree | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ |
+| **M4** | **Ordered Search (AVL)** | Height-Balanced AVL Tree | $\mathcal{O}(\log N)$ | $\mathcal{O}(\log N)$ | $\mathcal{O}(N)$ |
+| **M6** | **Network Reachability** | Iterative BFS / DFS | $\mathcal{O}(V + E)$ | $\mathcal{O}(V + E)$ | $\mathcal{O}(V)$ |
+| **M7** | **Shortest Delivery Route** | Dijkstra's Algorithm | $\mathcal{O}(V^2 + E)$ | $\mathcal{O}(V^2 + E)$ | $\mathcal{O}(V)$ |
+| **M8** | **Minimum Network Plan** | Prim's MST Algorithm | $\mathcal{O}(V^2)$ | $\mathcal{O}(V^2)$ | $\mathcal{O}(V)$ |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -337,19 +333,19 @@ cd RouteWise/DATA_STRUCTURES_PROJECT
 <table>
   <tr>
     <td align="center" width="33%">
-      <h3>🧑‍💻 Rana Riyasat Ali Khan</h3>
+      <h3>🧑‍💻 Rana Riasat Ali Khan</h3>
       <code>Roll No: 25F-0642</code><br/><br/>
-      <sub><b>Core Architecture & ADTs</b><br/>LinkedList, Stack, Queue, Max-Heap, Linear-Probe Hash Table & Dispatch Engine (<code>M1–M3</code>)</sub>
+      <sub><b>Modules 3, 4 & 8</b><br/>Delivery History & LIFO Undo Stack (<code>M3</code>), BST vs. Self-Balancing AVL Tree Indexing & Benchmarks (<code>M4</code>), Prim's Minimum Spanning Tree (<code>M8</code>)</sub>
     </td>
     <td align="center" width="33%">
       <h3>🧑‍💻 Muhammad Uzair</h3>
       <code>Roll No: 25F-0615</code><br/><br/>
-      <sub><b>Search Trees & Persistence</b><br/>Unbalanced BST, Self-Balancing AVL Rotations, Height Benchmarks & File I/O (<code>M4</code>)</sub>
+      <sub><b>Modules 1, 2 & Main Integration</b><br/>Customer List & Linear-Probe Hash Table (<code>M1</code>), Priority Max-Heap & FIFO Queue Dispatch (<code>M2</code>), Core CLI & System Integration (<code>main.cpp</code>)</sub>
     </td>
     <td align="center" width="33%">
       <h3>🧑‍💻 Muhammad Hasnain Fareed</h3>
       <code>Roll No: 25F-0616</code><br/><br/>
-      <sub><b>Graph Algorithms & SFML GUI</b><br/>Dual City Graph, BFS/DFS, Dijkstra, Prim's MST, Analytics & SFML 3.0 Map (<code>M5–M8</code>)</sub>
+      <sub><b>Modules 5, 6 & 7</b><br/>Weighted City Graph — Adj. List & Matrix (<code>M5</code>), Iterative BFS & DFS Reachability Traversals (<code>M6</code>), Dijkstra's Shortest Path Routing (<code>M7</code>)</sub>
     </td>
   </tr>
 </table>
