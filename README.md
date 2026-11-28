@@ -1,5 +1,3 @@
-[github_readme.md](https://github.com/user-attachments/files/35556002/github_readme.md)
-
 <div align="center">
 
 <!-- Animated Wave Header -->
