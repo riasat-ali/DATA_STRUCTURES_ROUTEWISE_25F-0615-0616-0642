@@ -1,8 +1,9 @@
-[github_readme (4).md](https://github.com/user-attachments/files/35556903/github_readme.4.md)
+[github_readme (5).md](https://github.com/user-attachments/files/35556946/github_readme.5.md)
 <div align="center">
 
-<!-- 🔥 HERO NEON WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,25:0f172a,55:1d4ed8,80:0284c7,100:06b6d4&height=230&section=header&text=ROUTEWISE&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Zero-STL%20Smart%20Delivery%2C%20Priority%20Dispatch%20%26%20Route%20Optimization%20Engine&descAlignY=62&descSize=17" width="100%" alt="RouteWise Header Banner" />
+<!-- 🔥 HERO BANNER -->
+<h1>🚚 ROUTEWISE</h1>
+<p><b>Zero-STL Smart Delivery, Priority Dispatch &amp; Route Optimization Engine</b></p>
 
 <!-- ⌨️ DYNAMIC TYPING SVG SUBTITLE -->
 <a href="https://git.io/typing-svg">
@@ -353,6 +354,8 @@ cd RouteWise/DATA_STRUCTURES_PROJECT
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:050811&height=130&section=footer" width="100%" alt="RouteWise Footer Banner" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<sub>Built with pure C++ pointers, custom templates & SFML 3.0 • FAST-NUCES CFD</sub>
 
 </div>
