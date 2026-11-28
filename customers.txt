@@ -1,0 +1,7 @@
+# customerId|name|phone|address
+1|Ali Khan|03001234567|Model Town, Faisalabad
+2|Sara Ahmed|03211234567|Gulberg, Lahore
+3|Usman Tariq|03331234567|F-8, Islamabad
+4|Hina Malik|03451234567|Clifton, Karachi
+5|Bilal Raza|03011234567|Satellite Town, Rawalpindi
+6|Ayesha Noor|03121234567|Peoples Colony, Faisalabad

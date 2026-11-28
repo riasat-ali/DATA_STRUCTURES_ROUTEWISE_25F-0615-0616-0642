@@ -1,0 +1,3 @@
+# username|password|role (admin or dispatcher)
+admin|admin123|admin
+dispatcher|dispatch123|dispatcher

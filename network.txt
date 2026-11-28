@@ -1,0 +1,24 @@
+# L|location name
+# R|location 1|location 2|distance in km
+L|Warehouse
+L|City Center
+L|University
+L|Hospital
+L|Airport
+L|Railway Station
+L|Industrial Area
+L|Residential Area
+R|Warehouse|City Center|5
+R|Warehouse|Industrial Area|4
+R|Warehouse|Railway Station|9
+R|City Center|University|6
+R|City Center|Hospital|3
+R|City Center|Railway Station|4
+R|University|Airport|7
+R|University|Hospital|5
+R|Hospital|Residential Area|6
+R|Hospital|Airport|12
+R|Airport|Residential Area|9
+R|Railway Station|Industrial Area|6
+R|Railway Station|Residential Area|8
+R|Industrial Area|Residential Area|11
