@@ -208,7 +208,7 @@ Launch a dedicated `1000×700` hardware-accelerated window and toggle live graph
 * **`[3]` Minimum Spanning Tree:** Highlights Prim's 34 km minimum-cost backbone in **Emerald Green**.
 
 <div align="center">
-  <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/NETWORK_TREE.png" alt="SFML 3.0 Interactive City Network Map" width="88%" />
+  <img src="SCREENSHOT/NETWORK_TREE.png" alt="SFML 3.0 Interactive City Network Map" width="88%" />
   <br/>
   <sub><i>Real-time SFML 3.0 rendering of Warehouse, City Center, University, Hospital, Airport, Railway Station, Industrial & Residential Areas.</i></sub>
 </div>
@@ -221,48 +221,48 @@ Launch a dedicated `1000×700` hardware-accelerated window and toggle live graph
   <tr>
     <td align="center" width="50%">
       <b>📦 Parcel Registration (Option 2 — M1)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Parcel_Registration.png" width="100%" />
+      <img src="SCREENSHOT/Parcel_Registration.png" width="100%" />
       <sub>Validates hubs & inserts simultaneously into Hash Table, BST & AVL.</sub>
     </td>
     <td align="center" width="50%">
       <b>⚡ O(1) Hash Tracking Lookup (Option 3 — M1/M4)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Tracking_Lookup.png" width="100%" />
+      <img src="SCREENSHOT/Tracking_Lookup.png" width="100%" />
       <sub>Locates Tracking ID <code>1005</code> in 1 hash probe & 1 AVL step.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <b>🔥 Max-Heap vs. FIFO Queue (Option 9 — M2)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Urgent_Delivery.png" width="100%" />
+      <img src="SCREENSHOT/Urgent_Delivery.png" width="100%" />
       <sub>Urgent P5 parcels preempt normal deliveries with arrival tie-breaking.</sub>
     </td>
     <td align="center" width="50%">
       <b>🚚 Priority Dispatch Execution (Option 6 — M2/M3)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Dispatched_Orders.png" width="100%" />
+      <img src="SCREENSHOT/Dispatched_Orders.png" width="100%" />
       <sub>Extracts highest-priority shipment & pushes rollback delta to Undo Stack.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <b>🧭 Dijkstra Shortest Path (Option 14 — M7)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/Route_Optimizaton.png" width="100%" />
+      <img src="SCREENSHOT/Route_Optimizaton.png" width="100%" />
       <sub>Optimal route: <code>Warehouse → City Center → University → Airport (18 km)</code>.</sub>
     </td>
     <td align="center" width="50%">
       <b>🌲 Prim's Minimum Spanning Tree (Option 15 — M8)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/MST.png" width="100%" />
+      <img src="SCREENSHOT/MST.png" width="100%" />
       <sub>Connects all 8 hubs in <b>34 km</b> vs. 95 km—saving <b>61 km (64.2%)</b>!</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <b>⚖️ BST vs. AVL Height Benchmark (Option 16 — M4)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/BST%20VS%20AVL.png" width="100%" />
+      <img src="SCREENSHOT/BST%20VS%20AVL.png" width="100%" />
       <sub>Sorted IDs skew BST to height <b>10</b>, while AVL stays balanced at height <b>4</b>!</sub>
     </td>
     <td align="center" width="50%">
       <b>📊 Executive Analytics Report (Option 19)</b><br/>
-      <img src="DATA_STRUCTURES_PROJECT/SCREENSHOT/REPORT.png" width="100%" />
+      <img src="SCREENSHOT/REPORT.png" width="100%" />
       <sub>Real-time delivery telemetry, weight analytics & CSV export.</sub>
     </td>
   </tr>
@@ -273,15 +273,25 @@ Launch a dedicated `1000×700` hardware-accelerated window and toggle live graph
 ## ⚡ Speed & Benchmark Arena
 
 ### 📊 Visual Impact: Why Self-Balancing AVL & Prim's MST Matter
-```text
-🌲 TREE HEIGHT (N = 10 Sorted Parcels)
-Unbalanced BST (Worst-Case Skew) : ████████████████████  Height: 10 | Lookups: 10 steps
-Self-Balancing AVL (6 Rotations) : ████████              Height:  4 | Lookups:  4 steps  ⚡ 60% FASTER
 
-🛣️ CITY NETWORK INFRASTRUCTURE COST (8 Hubs, 14 Roads)
-All Existing City Roads          : ████████████████████  95 km (100.0%)
-Prim's Minimum Spanning Tree     : ███████               34 km ( 35.8%)  💰 61 KM (64.2%) SAVED!
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌲 Tree Height & Lookup Depth (N = 10 Sorted Parcels)</h4>
+      <b>Unbalanced BST (Worst-Case Skew):</b><br/>
+      🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 <b>10 Levels</b> <i>(10 steps)</i><br/><br/>
+      <b>Self-Balancing AVL (6 Rotations):</b><br/>
+      🟩🟩🟩🟩⬛⬛⬛⬛⬛⬛ <b>4 Levels</b> <i>(4 steps — ⚡ <b>60% FASTER</b>)</i>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛣️ City Network Infrastructure Cost (8 Hubs, 14 Roads)</h4>
+      <b>All Existing City Roads:</b><br/>
+      🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧 <b>95 km</b> <i>(100.0% baseline)</i><br/><br/>
+      <b>Prim's Minimum Spanning Tree:</b><br/>
+      🟦🟦🟦🟦⬛⬛⬛⬛⬛⬛ <b>34 km</b> <i>(35.8% — 💰 <b>61 km / 64.2% SAVED</b>)</i>
+    </td>
+  </tr>
+</table>
 
 ### 📐 Asymptotic Complexity Matrix
 *(Where $N$ = Parcels, $V$ = City Locations, $E$ = Connecting Roads)*
@@ -311,7 +321,7 @@ Prim's Minimum Spanning Tree     : ███████               34 km ( 3
 ```bash
 # 1. Clone the repository
 git clone https://github.com/your-username/RouteWise.git
-cd RouteWise/DATA_STRUCTURES_PROJECT
+cd RouteWise
 
 # 2. Open DATA_STRUCTURES_PROJECT.slnx in Visual Studio
 # 3. Set Solution Configuration to: Debug | x64
