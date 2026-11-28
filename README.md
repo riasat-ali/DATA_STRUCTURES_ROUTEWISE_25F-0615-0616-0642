@@ -208,7 +208,7 @@ Launch a dedicated `1000×700` hardware-accelerated window and toggle live graph
 * **`[3]` Minimum Spanning Tree:** Highlights Prim's 34 km minimum-cost backbone in **Emerald Green**.
 
 <div align="center">
-  <img src="SCREENSHOT/NETWORK_TREE.png" alt="SFML 3.0 Interactive City Network Map" width="88%" />
+  <img src="NETWORK_TREE.png" alt="SFML 3.0 Interactive City Network Map" width="88%" />
   <br/>
   <sub><i>Real-time SFML 3.0 rendering of Warehouse, City Center, University, Hospital, Airport, Railway Station, Industrial & Residential Areas.</i></sub>
 </div>
