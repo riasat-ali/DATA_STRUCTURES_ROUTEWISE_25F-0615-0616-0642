@@ -1,4 +1,3 @@
-[github_readme (2).md](https://github.com/user-attachments/files/35556045/github_readme.2.md)
 <div align="center">
 
 <!-- 🔥 HERO NEON WAVE BANNER -->
