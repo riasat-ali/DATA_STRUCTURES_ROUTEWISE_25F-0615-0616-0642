@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- 🔥 HERO NEON WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,25:0f172a,55:1d4ed8,80:0284c7,100:06b6d4&height=250&section=header&text=🚚%20ROUTEWISE&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=⚡%20ZERO-STL%20SMART%20DELIVERY%2C%20PRIORITY%20DISPATCH%20%26%20ROUTE%20OPTIMIZATION%20ENGINE%20⚡&descAlignY=61&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,25:0f172a,55:1d4ed8,80:0284c7,100:06b6d4&height=230&section=header&text=ROUTEWISE&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Zero-STL%20Smart%20Delivery%2C%20Priority%20Dispatch%20%26%20Route%20Optimization%20Engine&descAlignY=62&descSize=17" width="100%" alt="RouteWise Header Banner" />
 
 <!-- ⌨️ DYNAMIC TYPING SVG SUBTITLE -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=880&height=75&lines=🚫+0%25+STL+Containers.+100%25+Hand-Crafted+Raw+C%2B%2B+Pointers+%26+Templates.;🧭+Dijkstra+Routing+%7C+🌲+Prim's+MST+%7C+⚖️+AVL+Trees+%7C+🎮+SFML+3.0+Live+Map!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=0%25+STL+Containers+%7C+100%25+Hand-Crafted+Raw+C%2B%2B+Pointers+%26+Templates;Dijkstra+Routing+%7C+Prim's+MST+%7C+AVL+Trees+%7C+SFML+3.0+Live+Map" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -352,6 +352,6 @@ cd RouteWise/DATA_STRUCTURES_PROJECT
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:050811&height=130&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:050811&height=130&section=footer" width="100%" alt="RouteWise Footer Banner" />
 
 </div>
