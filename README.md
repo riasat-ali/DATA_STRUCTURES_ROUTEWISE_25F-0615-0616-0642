@@ -219,7 +219,7 @@ flowchart LR
 
 | Tracking lookup | Route optimization |
 |:-:|:-:|
-| ![Tracking lookup](Tracking_Lookup.png) | ![Route optimization](Route_Optimization.png) |
+| ![Tracking lookup](Tracking_Lookup.png) | ![Route optimization](Route_Optimizaton.png) |
 
 | Minimum spanning tree |
 |:-:|
