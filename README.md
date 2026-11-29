@@ -215,19 +215,19 @@ flowchart LR
 
 | Parcel registration | Priority dispatching |
 |:-:|:-:|
-| ![Parcel registration](docs/screenshots/01_parcel_registration.png) | ![Priority dispatching](docs/screenshots/02_priority_dispatch.png) |
+| ![Parcel registration](Parcel_Registration.png) | ![Priority dispatching](Urgent_Delivery.png) |
 
 | Tracking lookup | Route optimization |
 |:-:|:-:|
-| ![Tracking lookup](docs/screenshots/03_tracking_lookup.png) | ![Route optimization](docs/screenshots/04_route_optimization.png) |
+| ![Tracking lookup](Tracking_Lookup.png) | ![Route optimization](Route_Optimization.png) |
 
 | BST vs AVL | Minimum spanning tree |
 |:-:|:-:|
-| ![BST vs AVL](docs/screenshots/05_bst_avl_compare.png) | ![Minimum spanning tree](docs/screenshots/06_minimum_spanning_tree.png) |
+| ![BST vs AVL](BST_VS_AVL.png) | ![Minimum spanning tree](MST.png) |
 
 | Network map (SFML) | Delivery report |
 |:-:|:-:|
-| ![Network map](docs/screenshots/07_network_map.png) | ![Delivery report](docs/screenshots/08_report.png) |
+| ![Network map](NETWORK_TREE.png) | ![Delivery report](REPORT.png) |
 
 ## 🧱 Project structure
 
