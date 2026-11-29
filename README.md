@@ -221,9 +221,9 @@ flowchart LR
 |:-:|:-:|
 | ![Tracking lookup](Tracking_Lookup.png) | ![Route optimization](Route_Optimization.png) |
 
-| BST vs AVL | Minimum spanning tree |
-|:-:|:-:|
-| ![BST vs AVL](BST_VS_AVL.png) | ![Minimum spanning tree](MST.png) |
+| Minimum spanning tree |
+|:-:|
+| ![Minimum spanning tree](MST.png) |
 
 | Network map (SFML) | Delivery report |
 |:-:|:-:|
